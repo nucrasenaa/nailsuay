@@ -1,0 +1,34 @@
+import type { Metadata } from 'next';
+import { company, site } from '@/lib/site';
+import './globals.css';
+
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: site.title,
+  description: site.description,
+  alternates: { canonical: site.url },
+  openGraph: {
+    title: site.title,
+    description: site.description,
+    url: site.url,
+    siteName: company.thaiName,
+    locale: 'th_TH',
+    type: 'website',
+    images: [{ url: '/images/nailsuay-hero.webp', width: 1536, height: 1024, alt: 'ช่างทำเล็บกำลังทำงานที่โต๊ะอุปกรณ์ทำเล็บ' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: site.title,
+    description: site.description,
+    images: ['/images/nailsuay-hero.webp'],
+  },
+  robots: { index: true, follow: true },
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="th">
+      <body>{children}</body>
+    </html>
+  );
+}

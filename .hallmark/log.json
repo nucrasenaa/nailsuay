@@ -1,0 +1,56 @@
+[
+ {
+  "mode": "build",
+  "theme": "ink",
+  "genre": "playful",
+  "shape": "Workbench",
+  "axes": "light/grotesk-sans/chromatic-teal",
+  "posture": "full-palette",
+  "hero": "Poster",
+  "nav": "floating pill",
+  "footer": "letter close",
+  "draw": "f6cf1f",
+  "imagery": "AI-generated local hero and real local product photos",
+  "photos": [],
+  "entry": "NAILSUAY youthful nail catalogue and tool shop",
+  "fingerprint": "youthful-thai-nail-salon-11cd·6b2c6462·2026-12-10·r0",
+  "sections": [
+   "hero",
+   "care facts",
+   "range rail",
+   "catalogue index",
+   "beginner kit",
+   "contact",
+   "footer"
+  ],
+  "signature": "a colorful nail worktable with a real low-price local catalogue",
+  "prompt": "Youthful Thai nail salon supply catalogue for NAILSUAY Co., Ltd.",
+  "critique": "P5 H5 E4 S5 R4 V5; weakest E, kept the product grid compact and gave the hero a real worktable image plus a direct phone action.",
+  "date": "2026-12-10"
+ },
+ {
+  "mode": "build",
+  "theme": "atelier",
+  "shape": "Narrative Workflow",
+  "axes": "light/roman-serif/cool",
+  "hero": "Banner",
+  "nav": "search-led bar",
+  "footer": "colophon block",
+  "imagery": "AI-generated local hero and real local product photographs",
+  "photos": [],
+  "entry": "LENSEYE mature eyewear catalogue and optical showroom",
+  "fingerprint": "mature-thai-eyewear-catalogue-646a·6b2c6462·2026-12-09·r0",
+  "sections": [
+   "hero",
+   "lookbook close",
+   "category range",
+   "catalogue index",
+   "lens notes",
+   "contact",
+   "footer"
+  ],
+  "signature": "quiet eyewear fitting scene with a real local catalogue",
+  "prompt": "Mature Thai eyewear catalogue and optical showroom for LENSEYE Co., Ltd.",
+  "date": "2026-12-09"
+ }
+]

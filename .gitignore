@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+.next/
+out/
+.wrangler/
+tmp/
+.DS_Store
+.env
+.env.local
+npm-debug.log*
+public/images/sport-sport-hero.png
+public/images/lenseye-hero.png
